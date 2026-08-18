@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    font-family: Arial, sans-serif;
+
+    background: #0b1020;
+
+    color: white;
+}
+
+
+/* MAIN GAME */
+
+.game {
+    width: 100%;
+    max-width: 850px;
+
+    padding: 25px 35px;
+
+    background: #11182b;
+
+    border: 1px solid #26314d;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+
+/* HEADER */
+
+header h1 {
+    font-size: 32px;
+
+    margin-bottom: 5px;
+}
+
+
+header p {
+    color: #8d98b3;
+
+    font-size: 14px;
+}
+
+
+/* RULES */
+
+.rules {
+    margin: 20px 0;
+
+    padding: 14px;
+
+    background: #0c1324;
+
+    border-radius: 12px;
+
+    border: 1px solid #222d47;
+}
+
+
+.rules h2 {
+    font-size: 14px;
+
+    margin-bottom: 10px;
+
+    color: #8ea8ff;
+}
+
+
+.rules-list {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 25px;
+
+    flex-wrap: wrap;
+
+    color: #c4cad8;
+
+    font-size: 13px;
+}
+
+
+/* SCORE */
+
+.score {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+    margin: 18px 0;
+}
+
+
+.score div {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+}
+
+
+.score small {
+    color: #7f8ba5;
+
+    font-size: 10px;
+
+    font-weight: bold;
+}
+
+
+.score strong {
+    font-size: 22px;
+}
+
+
+.score > span {
+    color: #65708a;
+}
+
+
+/* BATTLE */
+
+.battle {
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 35px;
+
+    margin: 10px 0 15px;
+}
+
+
+.player {
+    width: 180px;
+
+    padding: 15px;
+
+    background: #0c1324;
+
+    border-radius: 14px;
+
+    border: 1px solid #222d47;
+}
+
+
+.player > p {
+    color: #75819c;
+
+    font-size: 10px;
+
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+
+.choice {
+    width: 65px;
+    height: 65px;
+
+    margin: 10px auto;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background: #17213a;
+
+    font-size: 30px;
+}
+
+
+.player h3 {
+    font-size: 14px;
+}
+
+
+.vs {
+    color: #68738b;
+
+    font-size: 13px;
+
+    font-weight: bold;
+}
+
+
+/* RESULT */
+
+.result {
+    margin: 10px 0;
+}
+
+
+.result h2 {
+    font-size: 20px;
+
+    margin-bottom: 4px;
+}
+
+
+.result p {
+    color: #8d98b3;
+
+    font-size: 13px;
+}
+
+
+/* BUTTONS */
+
+.buttons {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 12px;
+
+    margin: 18px 0;
+}
+
+
+.game-btn {
+    width: 120px;
+
+    padding: 10px;
+
+    border: 1px solid #2a3654;
+
+    border-radius: 10px;
+
+    background: #151f35;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    transition: 0.2s;
+}
+
+
+.game-btn span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 12px;
+}
+
+
+.game-btn:hover {
+    transform: translateY(-3px);
+
+    background: #1d2a47;
+
+    border-color: #7189e8;
+}
+
+
+.game-btn:disabled {
+    opacity: 0.35;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* NEXT BUTTON */
+
+.next-btn {
+    padding: 9px 22px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #627eea;
+
+    color: white;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    display: none;
+}
+
+
+.next-btn:hover {
+    background: #718cf0;
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: 15px;
+
+    color: #505b73;
+
+    font-size: 10px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+
+    .game {
+        padding: 20px 15px;
+    }
+
+
+    header h1 {
+        font-size: 26px;
+    }
+
+
+    .rules-list {
+        gap: 8px;
+
+        flex-direction: column;
+    }
+
+
+    .battle {
+        gap: 10px;
+    }
+
+
+    .player {
+        width: 140px;
+    }
+
+
+    .buttons {
+        gap: 7px;
+    }
+
+
+    .game-btn {
+        width: 95px;
+    }
+
+}

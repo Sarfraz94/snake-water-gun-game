@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Snake Water Gun Game</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game">
+
+        <!-- Header -->
+        <header>
+            <h1>Snake Water Gun</h1>
+            <p>Classic JavaScript Mini Game</p>
+        </header>
+
+
+        <!-- Rules -->
+        <section class="rules">
+
+            <h2>Game Rules</h2>
+
+            <div class="rules-list">
+
+                <span>🐍 Snake beats 💧 Water</span>
+                <span>💧 Water beats 🔫 Gun</span>
+                <span>🔫 Gun beats 🐍 Snake</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Score -->
+        <div class="score">
+
+            <div>
+                <small>YOU</small>
+                <strong id="userScore">0</strong>
+            </div>
+
+            <span>:</span>
+
+            <div>
+                <small>COMPUTER</small>
+                <strong id="computerScore">0</strong>
+            </div>
+
+        </div>
+
+
+        <!-- Battle -->
+        <section class="battle">
+
+            <!-- User -->
+            <div class="player">
+
+                <p>YOUR CHOICE</p>
+
+                <div class="choice" id="userChoice">
+                    ?
+                </div>
+
+                <h3 id="userChoiceName">Choose</h3>
+
+            </div>
+
+
+            <div class="vs">VS</div>
+
+
+            <!-- Computer -->
+            <div class="player">
+
+                <p>COMPUTER</p>
+
+                <div class="choice" id="computerChoice">
+                    ?
+                </div>
+
+                <h3 id="computerChoiceName">Waiting</h3>
+
+            </div>
+
+        </section>
+
+
+        <!-- Result -->
+        <section class="result">
+
+            <h2 id="resultTitle">Make your move!</h2>
+
+            <p id="resultMessage">
+                Select one option below.
+            </p>
+
+        </section>
+
+
+        <!-- Buttons -->
+        <div class="buttons">
+
+            <button class="game-btn" data-choice="S">
+                🐍
+                <span>Snake</span>
+            </button>
+
+            <button class="game-btn" data-choice="W">
+                💧
+                <span>Water</span>
+            </button>
+
+            <button class="game-btn" data-choice="G">
+                🔫
+                <span>Gun</span>
+            </button>
+
+        </div>
+
+
+        <!-- Next Round -->
+        <button id="nextRound" class="next-btn">
+            Next Round
+        </button>
+
+
+        <footer>
+            Built with HTML • CSS • JavaScript
+        </footer>
+
+    </div>
+
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
